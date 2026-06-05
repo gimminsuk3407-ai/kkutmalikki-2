@@ -1,0 +1,6 @@
+Paste this file into Firebase Console > Realtime Database > Rules.
+
+Important:
+- Enable Anonymous sign-in in Firebase Authentication.
+- This project uses Realtime Database, not Cloud Firestore.
+- Keep .read and .write restricted to authenticated users.
